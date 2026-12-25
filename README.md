@@ -1,1 +1,3 @@
-# family-data-579zcc0w
+# family data page
+
+Static page, updated daily.
